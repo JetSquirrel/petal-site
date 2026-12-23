@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Petal：图数据库 IDE</title>
+<meta name="description" content="Petal 是用来探索和查询图数据库的桌面应用，支持 Neo4j、Memgraph、Amazon Neptune、NebulaGraph、TigerGraph、PuppyGraph、Gremlin 服务器和 HawDB。">
+<meta name="theme-color" content="#b4235a">
+<link rel="canonical" href="https://jetsquirrel.github.io/petal-site/zh/">
+<link rel="alternate" hreflang="en" href="https://jetsquirrel.github.io/petal-site/">
+<link rel="alternate" hreflang="zh-CN" href="https://jetsquirrel.github.io/petal-site/zh/">
+<meta property="og:title" content="Petal：图数据库 IDE">
+<meta property="og:description" content="Petal 是用来探索和查询图数据库的桌面应用，支持 Neo4j、Memgraph、Amazon Neptune、NebulaGraph、TigerGraph、PuppyGraph、Gremlin 服务器和 HawDB。">
+<meta property="og:image" content="https://jetsquirrel.github.io/petal-site/assets/shots/og.png">
+<meta property="og:url" content="https://jetsquirrel.github.io/petal-site/zh/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.png">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="hero">
+  <nav class="bar">
+    <a class="brand" href="./"><img src="../assets/petal.png" width="256" height="256" alt="">Petal</a>
+    <a href="https://github.com/JetSquirrel/petal#readme">使用说明</a>
+    <a href="https://github.com/JetSquirrel/petal">源代码</a>
+    <a href="../" lang="en" hreflang="en">English</a>
+  </nav>
+  <h1>沿着每一条关系，看清你的图。</h1>
+  <div class="hero-row">
+    <p>Petal 是图数据库的桌面应用。用短语搜索，双击节点带出邻居，需要时再写查询语句。</p>
+    <div class="get">
+      <a class="button" href="#download" data-download="下载 {os} 版">下载 Petal</a>
+      <small data-download-note>0.2.0 版，支持 macOS、Windows 和 Linux。</small>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="first">
+    <div class="phrase" lang="en"><b>Person</b><i>WORKS_AT</i><b>Company</b></div>
+    <figure><img src="../assets/shots/explore.webp" width="2640" height="1680" alt="在 Petal 中搜索 Person WORKS_AT Company 的结果：人物与所在公司相连"><figcaption>在 Petal 自带的演示图上运行这条短语的结果。不连数据库也能先试用。</figcaption></figure>
+  </div>
+  <section class="reads">
+    <div>
+      <h2>不写查询也能搜索</h2>
+      <p>输入时，Petal 会按数据库里已有的标签和关系类型给出可选的解读。整个过程不用语言模型，同样的短语适用于每一种数据库。</p>
+    </div>
+    <dl>
+      <div><dt>Person</dt><dd>所有人物</dd></div>
+      <div><dt>Person Inês</dt><dd>属性中含有“Inês”的人物</dd></div>
+      <div><dt>Person WORKS_AT Company</dt><dd>人物，以及他们任职的公司</dd></div>
+      <div><dt>Project DEPENDS_ON</dt><dd>项目，以及它们依赖的对象</dd></div>
+      <div><dt>“Sparrow DB”</dt><dd>属性中含有这些字词的任何节点</dd></div>
+    </dl>
+  </section>
+  <section class="scene">
+    <header>
+      <h2>查询和结果放在一起</h2>
+      <p>笔记本可以运行数据库自己的查询语言，也可以运行短语。每个结果都能以图、表格或原始 JSON 查看，再加入场景。</p>
+    </header>
+    <figure><img src="../assets/shots/notebook.webp" width="2640" height="1680" alt="Petal 笔记本，显示一条查询及其结果" loading="lazy"></figure>
+  </section>
+  <section class="scene">
+    <header>
+      <h2>看清数据的结构</h2>
+      <p>Schema 工作区画出所有标签、标签之间的关系和各自的数量。选中一项即可打开对应的数据。此功能将随 0.2.0 之后的下一版发布。</p>
+    </header>
+    <figure><img src="../assets/shots/schema.webp" width="2640" height="1680" alt="Schema 工作区，以图的形式显示标签之间的关系" loading="lazy"></figure>
+  </section>
+  <section class="scene">
+    <header>
+      <h2>连接你正在用的数据库</h2>
+      <p>支持 Neo4j、Memgraph、PuppyGraph、TigerGraph、Amazon Neptune、NebulaGraph 和 Gremlin 服务器。HawDB 直接在本机运行，不用搭服务器。SPARQL 端点将随下一版支持。Petal 不会保存你的密码。</p>
+    </header>
+    <figure><img src="../assets/shots/connect.webp" width="2640" height="1680" alt="Petal 的连接管理器，列出可以打开的数据库" loading="lazy"></figure>
+  </section>
+  <section class="assist">
+    <h2>和 AI 助手一起看图</h2>
+    <p>Petal 内置 MCP 服务器，默认关闭。开启后，Claude Code 等 MCP 客户端可以读取 Schema、运行查询、查看你的场景，并把结果加入场景和笔记本。</p>
+    <pre tabindex="0"><code>claude mcp add --transport http petal http://127.0.0.1:7470/mcp --header "Authorization: Bearer &lt;token&gt;"</code></pre>
+    <p>Petal 会显示这条命令，并填好你的 token。</p>
+  </section>
+  <section id="download">
+    <h2>下载 Petal 0.2.0</h2>
+    <dl class="downloads">
+      <div><dt>macOS</dt>
+        <dd><a href="https://github.com/JetSquirrel/petal/releases/download/v0.2.0/Petal-0.2.0-macos-arm64.dmg" data-os="macos" data-note="0.2.0 版，适用于 Apple 芯片的 Mac。">Apple 芯片</a></dd>
+        <dd><a href="https://github.com/JetSquirrel/petal/releases/download/v0.2.0/Petal-0.2.0-macos-x86_64.dmg">Intel 芯片</a></dd></div>
+      <div><dt>Windows</dt>
+        <dd><a href="https://github.com/JetSquirrel/petal/releases/download/v0.2.0/Petal-0.2.0-windows-x86_64-setup.exe" data-os="windows" data-note="0.2.0 版，适用于 Windows x86-64。">x86-64 安装程序</a></dd>
+        <dd><a href="https://github.com/JetSquirrel/petal/releases/download/v0.2.0/Petal-0.2.0-windows-arm64-setup.exe">ARM64 安装程序</a></dd></div>
+      <div><dt>Linux</dt>
+        <dd><a href="https://github.com/JetSquirrel/petal/releases/download/v0.2.0/petal_0.2.0_amd64.deb" data-os="linux" data-note="0.2.0 版，适用于 Ubuntu 24.04 和 Debian（x86-64）。">x86-64 .deb</a></dd>
+        <dd><a href="https://github.com/JetSquirrel/petal/releases/download/v0.2.0/petal_0.2.0_arm64.deb">ARM64 .deb</a></dd></div>
+    </dl>
+    <p class="note">macOS 版没有经过 Apple 公证。如果首次打开时被拦截，请在“系统设置”的“隐私与安全性”中允许打开。</p>
+    <p class="note">Linux 安装包基于 Ubuntu 24.04 构建。便携版和校验文件在<a href="https://github.com/JetSquirrel/petal/releases/tag/v0.2.0">发布页</a>。</p>
+  </section>
+</main>
+<footer>
+  <p>截图为 Petal 开发版，使用自带的演示图。</p>
+  <p>各数据库的名称和标志归其所有者所有。</p>
+</footer>
+<script src="../site.js" defer></script>
+</body>
+</html>
