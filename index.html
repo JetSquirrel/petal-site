@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Petal, a graph database IDE</title>
 <meta name="description" content="Petal is a desktop app for exploring and querying graph databases: Neo4j, Memgraph, Amazon Neptune, NebulaGraph, TigerGraph, PuppyGraph, Gremlin servers and HawDB.">
-<meta name="theme-color" content="#b4235a">
+<meta name="theme-color" content="#fbf0f4">
 <link rel="canonical" href="https://jetsquirrel.github.io/petal-site/">
 <link rel="alternate" hreflang="en" href="https://jetsquirrel.github.io/petal-site/">
 <link rel="alternate" hreflang="zh-CN" href="https://jetsquirrel.github.io/petal-site/zh/">
@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://jetsquirrel.github.io/petal-site/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.png">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
 <header class="hero">
@@ -26,53 +26,57 @@
     <a href="https://github.com/JetSquirrel/petal">Source</a>
     <a href="zh/" lang="zh-CN" hreflang="zh-CN">中文</a>
   </nav>
-  <h1>Explore your graph, one connection at a time.</h1>
-  <div class="hero-row">
-    <p>Petal is a desktop app for graph databases. Search with a phrase, bring in neighbors with a double-click, and write queries when you want them.</p>
-    <div class="get">
+  <div class="opening">
+    <div>
+      <h1>Explore your graph, one connection at a time.</h1>
+      <p>Petal is a desktop app for graph databases. Search with a phrase, bring in neighbors with a double-click, and write queries when you want them.</p>
+      <div class="get">
       <a class="button" href="#download" data-download="Download for {os}">Download Petal</a>
       <small data-download-note>Version 0.2.0 for macOS, Windows and Linux.</small>
     </div>
+    </div>
+    <figure><img src="assets/shots/explore.webp" width="2640" height="1680" alt="Petal&#x27;s scene after searching for Person WORKS_AT Company: people linked to the companies they work at"></figure>
   </div>
 </header>
 <main>
-  <div class="first">
-    <div class="phrase" lang="en"><b>Person</b><i>WORKS_AT</i><b>Company</b></div>
-    <figure><img src="assets/shots/explore.webp" width="2640" height="1680" alt="Petal&#x27;s scene after searching for Person WORKS_AT Company: people linked to the companies they work at"><figcaption>This phrase, run on the demo graph that comes with Petal. You can try it before you connect a database.</figcaption></figure>
-  </div>
-  <section class="reads">
-    <div>
-      <h2>Search without writing a query</h2>
-      <p>As you type, Petal suggests readings of the phrase from your database's own labels and relationship types. It uses no language model, and the same phrases work on every database.</p>
-    </div>
-    <dl>
-      <div><dt>Person</dt><dd>every person</dd></div>
-      <div><dt>Person Inês</dt><dd>people with a property containing “Inês”</dd></div>
-      <div><dt>Person WORKS_AT Company</dt><dd>people, and the companies they work at</dd></div>
-      <div><dt>Project DEPENDS_ON</dt><dd>projects, and what they depend on</dd></div>
-      <div><dt>“Sparrow DB”</dt><dd>any node with a property containing the words</dd></div>
+  <section class="works">
+    <h2>Bring the database you have</h2>
+    <ul class="logos">
+      <li><a href="https://github.com/JetSquirrel/petal#neo4j"><img src="assets/logos/neo4j.png" width="26" height="26" alt="">Neo4j</a></li>
+      <li><a href="https://github.com/JetSquirrel/petal#memgraph"><img src="assets/logos/memgraph.png" width="26" height="26" alt="">Memgraph</a></li>
+      <li><a href="https://github.com/JetSquirrel/petal#amazon-neptune"><img src="assets/logos/neptune.png" width="26" height="26" alt="">Amazon Neptune</a></li>
+      <li><a href="databases/nebulagraph/"><img src="assets/logos/nebula.svg" width="26" height="26" alt="">NebulaGraph</a></li>
+      <li><a href="databases/tigergraph/"><img src="assets/logos/tigergraph.png" width="26" height="26" alt="">TigerGraph</a></li>
+      <li><a href="https://github.com/JetSquirrel/petal#puppygraph"><img src="assets/logos/puppygraph.svg" width="26" height="26" alt="">PuppyGraph</a></li>
+      <li><a href="https://github.com/JetSquirrel/petal#gremlin-servers"><img src="assets/logos/gremlin.png" width="26" height="26" alt="">Gremlin servers</a></li>
+      <li><a href="databases/hawdb/"><img src="assets/logos/hawdb.svg" width="26" height="26" alt="">HawDB</a></li>
+    </ul>
+    <p>You can connect to all of these with Petal 0.2.0. HawDB runs on your own computer, with no server to set up. SPARQL endpoints come with the next release. Petal never saves your passwords.</p>
+  </section>
+  <section>
+    <h2>Search without writing a query</h2>
+    <p>As you type, Petal suggests readings of the phrase from your database's own labels and relationship types. It uses no language model, and the same phrases work on every database.</p>
+    <dl class="phrases">
+      <div><dt class="phrase"><b class="person">Person</b></dt><dd>every person</dd></div>
+      <div><dt class="phrase"><b class="person">Person</b><span>Inês</span></dt><dd>people with a property containing “Inês”</dd></div>
+      <div><dt class="phrase"><b class="person">Person</b><i>WORKS_AT</i><b class="company">Company</b></dt><dd>people, and the companies they work at</dd></div>
+      <div><dt class="phrase"><b class="project">Project</b><i>DEPENDS_ON</i><b class="any">?</b></dt><dd>projects, and what they depend on</dd></div>
+      <div><dt class="phrase"><span>“Sparrow DB”</span></dt><dd>any node with a property containing the words</dd></div>
     </dl>
   </section>
   <section class="scene">
-    <header>
+    <div>
       <h2>Keep each query with its result</h2>
       <p>The notebook runs your database's own language, and phrases too. See each result as a graph, a table or raw JSON, then add it to the scene.</p>
-    </header>
+    </div>
     <figure><img src="assets/shots/notebook.webp" width="2640" height="1680" alt="The Petal notebook with a query and its result" loading="lazy"></figure>
   </section>
-  <section class="scene">
-    <header>
+  <section class="scene flip">
+    <div>
       <h2>See how the data fits together</h2>
       <p>The Schema workspace maps your labels, the relationships between them and how many there are. Select one to open its data. It comes with the next release, after 0.2.0.</p>
-    </header>
+    </div>
     <figure><img src="assets/shots/schema.webp" width="2640" height="1680" alt="The Schema workspace showing labels as a graph of their relationships" loading="lazy"></figure>
-  </section>
-  <section class="scene">
-    <header>
-      <h2>Bring the database you have</h2>
-      <p>Neo4j, Memgraph, PuppyGraph, TigerGraph, Amazon Neptune, NebulaGraph and Gremlin servers. HawDB runs on your own computer, with no server to set up. SPARQL endpoints come with the next release. Petal never saves your passwords.</p>
-    </header>
-    <figure><img src="assets/shots/connect.webp" width="2640" height="1680" alt="Petal&#x27;s connection manager with the databases it can open" loading="lazy"></figure>
   </section>
   <section class="assist">
     <h2>Work on the graph with your assistant</h2>

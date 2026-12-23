@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Petal 支持的图数据库</title>
 <meta name="description" content="可以用 Petal 打开的图数据库：Neo4j、Memgraph、Amazon Neptune、NebulaGraph、TigerGraph、PuppyGraph、Gremlin 服务器和 HawDB。">
-<meta name="theme-color" content="#b4235a">
+<meta name="theme-color" content="#fbf0f4">
 <link rel="canonical" href="https://jetsquirrel.github.io/petal-site/zh/databases/">
 <link rel="alternate" hreflang="en" href="https://jetsquirrel.github.io/petal-site/databases/">
 <link rel="alternate" hreflang="zh-CN" href="https://jetsquirrel.github.io/petal-site/zh/databases/">
@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://jetsquirrel.github.io/petal-site/zh/databases/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../../favicon.png">
-<link rel="stylesheet" href="../../styles.css">
+<link rel="stylesheet" href="../../styles.css?v=2">
 </head>
 <body>
 <header class="hero page">
@@ -26,28 +26,28 @@
     <a href="https://github.com/JetSquirrel/petal">源代码</a>
     <a href="../../databases/" lang="en" hreflang="en">English</a>
   </nav>
-  <h1>Petal 能打开的数据库</h1>
+  <div class="title"><h1>Petal 能打开的数据库</h1></div>
   <p>Petal 0.2.0 可以连接以下数据库。点开可查看所需条件。</p>
 </header>
 <main>
-  <section class="reads list">
-    <dl>
-      <div><dt><a href="nebulagraph/">NebulaGraph</a></dt><dd>3.5 及以上版本，使用 nGQL</dd></div>
-      <div><dt><a href="tigergraph/">TigerGraph</a></dt><dd>3.9 及以上版本和 TigerGraph Cloud，使用 openCypher 和 GSQL</dd></div>
-      <div><dt><a href="hawdb/">HawDB</a></dt><dd>本机文件夹中的数据库，使用 Cypher</dd></div>
-      <div><dt><a href="https://github.com/JetSquirrel/petal#neo4j">Neo4j</a></dt><dd>5 及以上版本，包括 Aura，使用 Cypher</dd></div>
-      <div><dt><a href="https://github.com/JetSquirrel/petal#memgraph">Memgraph</a></dt><dd>使用 Cypher，仅桌面版</dd></div>
-      <div><dt><a href="https://github.com/JetSquirrel/petal#amazon-neptune">Amazon Neptune</a></dt><dd>Neptune Database，使用 openCypher</dd></div>
-      <div><dt><a href="https://github.com/JetSquirrel/petal#puppygraph">PuppyGraph</a></dt><dd>使用 openCypher，仅桌面版</dd></div>
-      <div><dt><a href="https://github.com/JetSquirrel/petal#gremlin-servers">Gremlin 服务器</a></dt><dd>TinkerPop、JanusGraph、HugeGraph 等支持 Gremlin 的数据库</dd></div>
-    </dl>
+  <section class="works">
+    <ul class="tiles">
+      <li><a href="nebulagraph/"><img src="../../assets/logos/nebula.svg" width="40" height="40" alt=""><b>NebulaGraph</b><span>3.5 及以上版本，使用 nGQL</span></a></li>
+      <li><a href="tigergraph/"><img src="../../assets/logos/tigergraph.png" width="40" height="40" alt=""><b>TigerGraph</b><span>3.9 及以上版本和 TigerGraph Cloud，使用 openCypher 和 GSQL</span></a></li>
+      <li><a href="hawdb/"><img src="../../assets/logos/hawdb.svg" width="40" height="40" alt=""><b>HawDB</b><span>本机文件夹中的数据库，使用 Cypher</span></a></li>
+      <li><a href="https://github.com/JetSquirrel/petal#neo4j"><img src="../../assets/logos/neo4j.png" width="40" height="40" alt=""><b>Neo4j</b><span>5 及以上版本，包括 Aura，使用 Cypher</span></a></li>
+      <li><a href="https://github.com/JetSquirrel/petal#memgraph"><img src="../../assets/logos/memgraph.png" width="40" height="40" alt=""><b>Memgraph</b><span>使用 Cypher，仅桌面版</span></a></li>
+      <li><a href="https://github.com/JetSquirrel/petal#amazon-neptune"><img src="../../assets/logos/neptune.png" width="40" height="40" alt=""><b>Amazon Neptune</b><span>Neptune Database，使用 openCypher</span></a></li>
+      <li><a href="https://github.com/JetSquirrel/petal#puppygraph"><img src="../../assets/logos/puppygraph.svg" width="40" height="40" alt=""><b>PuppyGraph</b><span>使用 openCypher，仅桌面版</span></a></li>
+      <li><a href="https://github.com/JetSquirrel/petal#gremlin-servers"><img src="../../assets/logos/gremlin.png" width="40" height="40" alt=""><b>Gremlin 服务器</b><span>TinkerPop、JanusGraph、HugeGraph 等支持 Gremlin 的数据库</span></a></li>
+    </ul>
   </section>
-  <section class="reads">
+  <section>
     <h2>下一版将支持</h2>
-    <dl>
-      <div><dt><a href="https://github.com/JetSquirrel/petal#sparql">SPARQL 端点</a></dt><dd>提供 SPARQL 1.1 查询端点的 RDF 数据库</dd></div>
-      <div><dt><a href="https://github.com/JetSquirrel/petal#amazon-neptune">Amazon Neptune Analytics</a></dt><dd>使用 openCypher</dd></div>
-    </dl>
+    <ul class="tiles">
+      <li><a href="https://github.com/JetSquirrel/petal#sparql"><img src="../../assets/logos/sparql.svg" width="40" height="40" alt=""><b>SPARQL 端点</b><span>提供 SPARQL 1.1 查询端点的 RDF 数据库</span></a></li>
+      <li><a href="https://github.com/JetSquirrel/petal#amazon-neptune"><img src="../../assets/logos/neptune.png" width="40" height="40" alt=""><b>Amazon Neptune Analytics</b><span>使用 openCypher</span></a></li>
+    </ul>
   </section>
 </main>
 <footer>

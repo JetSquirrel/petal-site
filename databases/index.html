@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Graph databases Petal supports</title>
 <meta name="description" content="The graph databases you can open in Petal: Neo4j, Memgraph, Amazon Neptune, NebulaGraph, TigerGraph, PuppyGraph, Gremlin servers and HawDB.">
-<meta name="theme-color" content="#b4235a">
+<meta name="theme-color" content="#fbf0f4">
 <link rel="canonical" href="https://jetsquirrel.github.io/petal-site/databases/">
 <link rel="alternate" hreflang="en" href="https://jetsquirrel.github.io/petal-site/databases/">
 <link rel="alternate" hreflang="zh-CN" href="https://jetsquirrel.github.io/petal-site/zh/databases/">
@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://jetsquirrel.github.io/petal-site/databases/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.png">
-<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../styles.css?v=2">
 </head>
 <body>
 <header class="hero page">
@@ -26,28 +26,28 @@
     <a href="https://github.com/JetSquirrel/petal">Source</a>
     <a href="../zh/databases/" lang="zh-CN" hreflang="zh-CN">中文</a>
   </nav>
-  <h1>Databases you can open in Petal</h1>
+  <div class="title"><h1>Databases you can open in Petal</h1></div>
   <p>You can connect to each of these with Petal 0.2.0. Pick one to see what it needs.</p>
 </header>
 <main>
-  <section class="reads list">
-    <dl>
-      <div><dt><a href="nebulagraph/">NebulaGraph</a></dt><dd>3.5 or later, with nGQL</dd></div>
-      <div><dt><a href="tigergraph/">TigerGraph</a></dt><dd>3.9 or later and TigerGraph Cloud, with openCypher and GSQL</dd></div>
-      <div><dt><a href="hawdb/">HawDB</a></dt><dd>A database in a folder on your computer, with Cypher</dd></div>
-      <div><dt><a href="https://github.com/JetSquirrel/petal#neo4j">Neo4j</a></dt><dd>5 or later, including Aura, with Cypher</dd></div>
-      <div><dt><a href="https://github.com/JetSquirrel/petal#memgraph">Memgraph</a></dt><dd>With Cypher, in the desktop apps</dd></div>
-      <div><dt><a href="https://github.com/JetSquirrel/petal#amazon-neptune">Amazon Neptune</a></dt><dd>Neptune Database, with openCypher</dd></div>
-      <div><dt><a href="https://github.com/JetSquirrel/petal#puppygraph">PuppyGraph</a></dt><dd>With openCypher, in the desktop apps</dd></div>
-      <div><dt><a href="https://github.com/JetSquirrel/petal#gremlin-servers">Gremlin servers</a></dt><dd>TinkerPop, JanusGraph, HugeGraph and others that speak Gremlin</dd></div>
-    </dl>
+  <section class="works">
+    <ul class="tiles">
+      <li><a href="nebulagraph/"><img src="../assets/logos/nebula.svg" width="40" height="40" alt=""><b>NebulaGraph</b><span>3.5 or later, with nGQL</span></a></li>
+      <li><a href="tigergraph/"><img src="../assets/logos/tigergraph.png" width="40" height="40" alt=""><b>TigerGraph</b><span>3.9 or later and TigerGraph Cloud, with openCypher and GSQL</span></a></li>
+      <li><a href="hawdb/"><img src="../assets/logos/hawdb.svg" width="40" height="40" alt=""><b>HawDB</b><span>A database in a folder on your computer, with Cypher</span></a></li>
+      <li><a href="https://github.com/JetSquirrel/petal#neo4j"><img src="../assets/logos/neo4j.png" width="40" height="40" alt=""><b>Neo4j</b><span>5 or later, including Aura, with Cypher</span></a></li>
+      <li><a href="https://github.com/JetSquirrel/petal#memgraph"><img src="../assets/logos/memgraph.png" width="40" height="40" alt=""><b>Memgraph</b><span>With Cypher, in the desktop apps</span></a></li>
+      <li><a href="https://github.com/JetSquirrel/petal#amazon-neptune"><img src="../assets/logos/neptune.png" width="40" height="40" alt=""><b>Amazon Neptune</b><span>Neptune Database, with openCypher</span></a></li>
+      <li><a href="https://github.com/JetSquirrel/petal#puppygraph"><img src="../assets/logos/puppygraph.svg" width="40" height="40" alt=""><b>PuppyGraph</b><span>With openCypher, in the desktop apps</span></a></li>
+      <li><a href="https://github.com/JetSquirrel/petal#gremlin-servers"><img src="../assets/logos/gremlin.png" width="40" height="40" alt=""><b>Gremlin servers</b><span>TinkerPop, JanusGraph, HugeGraph and others that speak Gremlin</span></a></li>
+    </ul>
   </section>
-  <section class="reads">
+  <section>
     <h2>Coming in the next release</h2>
-    <dl>
-      <div><dt><a href="https://github.com/JetSquirrel/petal#sparql">SPARQL endpoints</a></dt><dd>RDF databases with a SPARQL 1.1 query endpoint</dd></div>
-      <div><dt><a href="https://github.com/JetSquirrel/petal#amazon-neptune">Amazon Neptune Analytics</a></dt><dd>With openCypher</dd></div>
-    </dl>
+    <ul class="tiles">
+      <li><a href="https://github.com/JetSquirrel/petal#sparql"><img src="../assets/logos/sparql.svg" width="40" height="40" alt=""><b>SPARQL endpoints</b><span>RDF databases with a SPARQL 1.1 query endpoint</span></a></li>
+      <li><a href="https://github.com/JetSquirrel/petal#amazon-neptune"><img src="../assets/logos/neptune.png" width="40" height="40" alt=""><b>Amazon Neptune Analytics</b><span>With openCypher</span></a></li>
+    </ul>
   </section>
 </main>
 <footer>
