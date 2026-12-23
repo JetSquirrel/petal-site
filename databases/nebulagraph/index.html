@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Petal for NebulaGraph, a desktop graph explorer</title>
+<meta name="description" content="Explore a NebulaGraph space from your desktop: search with phrases, expand vertices and run nGQL. Works with NebulaGraph 3.5 or later.">
+<meta name="theme-color" content="#b4235a">
+<link rel="canonical" href="https://jetsquirrel.github.io/petal-site/databases/nebulagraph/">
+<link rel="alternate" hreflang="en" href="https://jetsquirrel.github.io/petal-site/databases/nebulagraph/">
+<link rel="alternate" hreflang="zh-CN" href="https://jetsquirrel.github.io/petal-site/zh/databases/nebulagraph/">
+<meta property="og:title" content="Petal for NebulaGraph, a desktop graph explorer">
+<meta property="og:description" content="Explore a NebulaGraph space from your desktop: search with phrases, expand vertices and run nGQL. Works with NebulaGraph 3.5 or later.">
+<meta property="og:image" content="https://jetsquirrel.github.io/petal-site/assets/shots/og.png">
+<meta property="og:url" content="https://jetsquirrel.github.io/petal-site/databases/nebulagraph/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.png">
+<link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+<header class="hero page">
+  <nav class="bar">
+    <a class="brand" href="../../"><img src="../../assets/petal.png" width="256" height="256" alt="">Petal</a>
+    <a href="../../databases/">Databases</a>
+    <a href="https://github.com/JetSquirrel/petal#readme">Guide</a>
+    <a href="https://github.com/JetSquirrel/petal">Source</a>
+    <a href="../../zh/databases/nebulagraph/" lang="zh-CN" hreflang="zh-CN">中文</a>
+  </nav>
+  <h1>Petal for NebulaGraph</h1>
+  <p>Explore a space by its tags and edge types, expand a vertex with a double-click, and run nGQL in the notebook.</p>
+</header>
+<main>
+  <section class="reads">
+    <h2>What you need</h2>
+    <ul>
+      <li>NebulaGraph 3.5 or later.</li>
+      <li><a href="https://github.com/vesoft-inc/nebula-http-gateway">nebula-http-gateway</a>, running next to graphd. graphd speaks a binary protocol, so Petal talks to it through this HTTP gateway.</li>
+    </ul>
+  </section>
+  <section class="reads">
+    <div>
+      <h2>Connect</h2>
+      <p>Open the connection manager with the database button at the top right, choose NebulaGraph and fill in these fields. <b>Test</b> checks them without leaving the graph you have open.</p>
+    </div>
+    <dl>
+      <div><dt>Gateway</dt><dd>Where the gateway listens, such as <code>http://localhost:8080</code>.</dd></div>
+      <div><dt>graphd</dt><dd>graphd's address as the gateway reaches it, such as <code>graphd:9669</code>. This is often not the address you would use yourself.</dd></div>
+      <div><dt>Space</dt><dd>The graph space to explore. If you leave it empty or get it wrong, the error lists the spaces that exist.</dd></div>
+      <div><dt>User and password</dt><dd>A NebulaGraph user. Petal keeps the password only while it runs.</dd></div>
+    </dl>
+    <figure><img src="../../assets/shots/connect-nebulagraph.webp" width="1636" height="1114" alt="Petal's NebulaGraph connection form, with fields for the gateway, graphd, space, user and password"></figure>
+  </section>
+  <section class="reads">
+    <h2>Good to know</h2>
+    <dl>
+      <div><dt>Tag counts are missing</dt><dd>Counts come from the space's last statistics job. Run <code>SUBMIT JOB STATS</code> to fill them in.</dd></div>
+      <div><dt>A query shows a table but no graph</dt><dd>The gateway reports vertices and edges only as columns of their own. Return them that way, as in <code>RETURN v, e, v2</code>, not inside a path or a list.</dd></div>
+      <div><dt>An edge pattern isn't in the schema</dt><dd>NebulaGraph doesn't record which tags an edge type joins, so Petal samples 25 edges of each type. A rare pairing can be missed.</dd></div>
+    </dl>
+  </section>
+  <section class="next">
+    <a class="button" href="../../#download">Download Petal</a>
+    <a href="../../databases/">All databases</a>
+    <a href="https://github.com/JetSquirrel/petal#nebulagraph">Full notes in the guide</a>
+  </section>
+</main>
+<footer>
+  <p>Database names and marks belong to their owners.</p>
+</footer>
+</body>
+</html>

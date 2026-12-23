@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://jetsquirrel.github.io/petal-site/</loc></url>
+  <url><loc>https://jetsquirrel.github.io/petal-site/databases/</loc></url>
+  <url><loc>https://jetsquirrel.github.io/petal-site/databases/nebulagraph/</loc></url>
+  <url><loc>https://jetsquirrel.github.io/petal-site/databases/tigergraph/</loc></url>
+  <url><loc>https://jetsquirrel.github.io/petal-site/databases/hawdb/</loc></url>
+  <url><loc>https://jetsquirrel.github.io/petal-site/zh/</loc></url>
+  <url><loc>https://jetsquirrel.github.io/petal-site/zh/databases/</loc></url>
+  <url><loc>https://jetsquirrel.github.io/petal-site/zh/databases/nebulagraph/</loc></url>
+  <url><loc>https://jetsquirrel.github.io/petal-site/zh/databases/tigergraph/</loc></url>
+  <url><loc>https://jetsquirrel.github.io/petal-site/zh/databases/hawdb/</loc></url>
+</urlset>

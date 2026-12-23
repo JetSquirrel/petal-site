@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Petal 连接 TigerGraph：桌面图探索工具</title>
+<meta name="description" content="在桌面上探索 TigerGraph：用短语搜索、展开顶点、运行 openCypher 或 GSQL。支持 TigerGraph 3.9 及以上版本和 TigerGraph Cloud。">
+<meta name="theme-color" content="#b4235a">
+<link rel="canonical" href="https://jetsquirrel.github.io/petal-site/zh/databases/tigergraph/">
+<link rel="alternate" hreflang="en" href="https://jetsquirrel.github.io/petal-site/databases/tigergraph/">
+<link rel="alternate" hreflang="zh-CN" href="https://jetsquirrel.github.io/petal-site/zh/databases/tigergraph/">
+<meta property="og:title" content="Petal 连接 TigerGraph：桌面图探索工具">
+<meta property="og:description" content="在桌面上探索 TigerGraph：用短语搜索、展开顶点、运行 openCypher 或 GSQL。支持 TigerGraph 3.9 及以上版本和 TigerGraph Cloud。">
+<meta property="og:image" content="https://jetsquirrel.github.io/petal-site/assets/shots/og.png">
+<meta property="og:url" content="https://jetsquirrel.github.io/petal-site/zh/databases/tigergraph/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../favicon.png">
+<link rel="stylesheet" href="../../../styles.css">
+</head>
+<body>
+<header class="hero page">
+  <nav class="bar">
+    <a class="brand" href="../../../zh/"><img src="../../../assets/petal.png" width="256" height="256" alt="">Petal</a>
+    <a href="../../../zh/databases/">数据库</a>
+    <a href="https://github.com/JetSquirrel/petal#readme">使用说明</a>
+    <a href="https://github.com/JetSquirrel/petal">源代码</a>
+    <a href="../../../databases/tigergraph/" lang="en" hreflang="en">English</a>
+  </nav>
+  <h1>用 Petal 探索 TigerGraph</h1>
+  <p>按顶点和边的类型浏览图，双击展开一个顶点，在笔记本里运行 openCypher 或解释执行的 GSQL。</p>
+</header>
+<main>
+  <section class="reads">
+    <h2>准备工作</h2>
+    <ul>
+      <li>TigerGraph 3.9 或更高版本，或 TigerGraph Cloud。Petal 在 TigerGraph Community 4.2.5 上测试过。</li>
+      <li>对目标图有读权限的用户。</li>
+    </ul>
+  </section>
+  <section class="reads">
+    <div>
+      <h2>连接</h2>
+      <p>点右上角的数据库按钮打开连接管理器，选择 TigerGraph，填写以下字段。<b>Test</b> 可以先测试连接，不影响当前打开的图。</p>
+    </div>
+    <dl>
+      <div><dt>Address</dt><dd><code>http://host:14240</code>；TigerGraph Cloud 填 <code>https://…i.tgcloud.io</code> 地址。</dd></div>
+      <div><dt>用户和密码</dt><dd>你的 TigerGraph 登录信息。如果 REST++ 需要 token，Petal 会用同一用户申请。密码只在 Petal 运行期间保留。</dd></div>
+      <div><dt>Graph</dt><dd>要探索的图。填错时，错误信息会列出现有的图。</dd></div>
+    </dl>
+    <figure><img src="../../../assets/shots/connect-tigergraph.webp" width="1636" height="1114" alt="Petal 的 TigerGraph 连接表单，包含地址、用户、图名和密码"></figure>
+  </section>
+  <section class="reads">
+    <h2>常见情况</h2>
+    <dl>
+      <div><dt>运行 GSQL</dt><dd>笔记本里的查询是 openCypher，以解释方式执行。查询以 <code>INTERPRET</code> 开头时，Petal 会原样运行。</dd></div>
+      <div><dt>在模式中搜索字词</dt><dd>在字词前写上顶点类型，如 <code>Person Ada WORKS_AT Company</code>，Petal 才知道要搜索哪些属性。</dd></div>
+      <div><dt>边特别多的顶点</dt><dd>每个顶点最多读取 2,000 条边，每次会话只读一次。反向边类型不会单独列出。</dd></div>
+    </dl>
+  </section>
+  <section class="next">
+    <a class="button" href="../../../zh/#download">下载 Petal</a>
+    <a href="../../../zh/databases/">全部数据库</a>
+    <a href="https://github.com/JetSquirrel/petal#tigergraph">使用说明中的完整介绍（英文）</a>
+  </section>
+</main>
+<footer>
+  <p>各数据库的名称和标志归其所有者所有。</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Petal 连接 NebulaGraph：桌面图探索工具</title>
+<meta name="description" content="在桌面上探索 NebulaGraph 图空间：用短语搜索、展开点、运行 nGQL。支持 NebulaGraph 3.5 及以上版本。">
+<meta name="theme-color" content="#b4235a">
+<link rel="canonical" href="https://jetsquirrel.github.io/petal-site/zh/databases/nebulagraph/">
+<link rel="alternate" hreflang="en" href="https://jetsquirrel.github.io/petal-site/databases/nebulagraph/">
+<link rel="alternate" hreflang="zh-CN" href="https://jetsquirrel.github.io/petal-site/zh/databases/nebulagraph/">
+<meta property="og:title" content="Petal 连接 NebulaGraph：桌面图探索工具">
+<meta property="og:description" content="在桌面上探索 NebulaGraph 图空间：用短语搜索、展开点、运行 nGQL。支持 NebulaGraph 3.5 及以上版本。">
+<meta property="og:image" content="https://jetsquirrel.github.io/petal-site/assets/shots/og.png">
+<meta property="og:url" content="https://jetsquirrel.github.io/petal-site/zh/databases/nebulagraph/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../favicon.png">
+<link rel="stylesheet" href="../../../styles.css">
+</head>
+<body>
+<header class="hero page">
+  <nav class="bar">
+    <a class="brand" href="../../../zh/"><img src="../../../assets/petal.png" width="256" height="256" alt="">Petal</a>
+    <a href="../../../zh/databases/">数据库</a>
+    <a href="https://github.com/JetSquirrel/petal#readme">使用说明</a>
+    <a href="https://github.com/JetSquirrel/petal">源代码</a>
+    <a href="../../../databases/nebulagraph/" lang="en" hreflang="en">English</a>
+  </nav>
+  <h1>用 Petal 探索 NebulaGraph</h1>
+  <p>按 Tag 和边类型浏览图空间，双击展开一个点，在笔记本里运行 nGQL。</p>
+</header>
+<main>
+  <section class="reads">
+    <h2>准备工作</h2>
+    <ul>
+      <li>NebulaGraph 3.5 或更高版本。</li>
+      <li>与 graphd 部署在一起的 <a href="https://github.com/vesoft-inc/nebula-http-gateway">nebula-http-gateway</a>。graphd 使用二进制协议，Petal 通过这个 HTTP 网关与它通信。</li>
+    </ul>
+  </section>
+  <section class="reads">
+    <div>
+      <h2>连接</h2>
+      <p>点右上角的数据库按钮打开连接管理器，选择 NebulaGraph，填写以下字段。<b>Test</b> 可以先测试连接，不影响当前打开的图。</p>
+    </div>
+    <dl>
+      <div><dt>Gateway</dt><dd>网关的监听地址，如 <code>http://localhost:8080</code>。</dd></div>
+      <div><dt>graphd</dt><dd>从网关访问 graphd 的地址，如 <code>graphd:9669</code>。它往往和你自己访问时用的地址不同。</dd></div>
+      <div><dt>Space</dt><dd>要探索的图空间。留空或填错时，错误信息会列出现有的图空间。</dd></div>
+      <div><dt>用户和密码</dt><dd>NebulaGraph 用户。密码只在 Petal 运行期间保留。</dd></div>
+    </dl>
+    <figure><img src="../../../assets/shots/connect-nebulagraph.webp" width="1636" height="1114" alt="Petal 的 NebulaGraph 连接表单，包含网关、graphd、图空间、用户和密码"></figure>
+  </section>
+  <section class="reads">
+    <h2>常见情况</h2>
+    <dl>
+      <div><dt>Tag 没有显示数量</dt><dd>数量来自图空间最近一次统计任务。运行 <code>SUBMIT JOB STATS</code> 即可更新。</dd></div>
+      <div><dt>查询只有表格，没有图</dt><dd>网关只识别单独成列的点和边。请写成 <code>RETURN v, e, v2</code>，不要放在路径或列表里返回。</dd></div>
+      <div><dt>Schema 里缺少某种边的组合</dt><dd>NebulaGraph 不记录边类型连接哪些 Tag，Petal 对每种边类型抽样 25 条，少见的组合可能会漏掉。</dd></div>
+    </dl>
+  </section>
+  <section class="next">
+    <a class="button" href="../../../zh/#download">下载 Petal</a>
+    <a href="../../../zh/databases/">全部数据库</a>
+    <a href="https://github.com/JetSquirrel/petal#nebulagraph">使用说明中的完整介绍（英文）</a>
+  </section>
+</main>
+<footer>
+  <p>各数据库的名称和标志归其所有者所有。</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Petal 打开 HawDB：嵌入式图数据库</title>
+<meta name="description" content="用 Petal 打开本机文件夹中的 HawDB 图数据库并进行探索，不用运行服务器。">
+<meta name="theme-color" content="#b4235a">
+<link rel="canonical" href="https://jetsquirrel.github.io/petal-site/zh/databases/hawdb/">
+<link rel="alternate" hreflang="en" href="https://jetsquirrel.github.io/petal-site/databases/hawdb/">
+<link rel="alternate" hreflang="zh-CN" href="https://jetsquirrel.github.io/petal-site/zh/databases/hawdb/">
+<meta property="og:title" content="Petal 打开 HawDB：嵌入式图数据库">
+<meta property="og:description" content="用 Petal 打开本机文件夹中的 HawDB 图数据库并进行探索，不用运行服务器。">
+<meta property="og:image" content="https://jetsquirrel.github.io/petal-site/assets/shots/og.png">
+<meta property="og:url" content="https://jetsquirrel.github.io/petal-site/zh/databases/hawdb/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../../favicon.png">
+<link rel="stylesheet" href="../../../styles.css">
+</head>
+<body>
+<header class="hero page">
+  <nav class="bar">
+    <a class="brand" href="../../../zh/"><img src="../../../assets/petal.png" width="256" height="256" alt="">Petal</a>
+    <a href="../../../zh/databases/">数据库</a>
+    <a href="https://github.com/JetSquirrel/petal#readme">使用说明</a>
+    <a href="https://github.com/JetSquirrel/petal">源代码</a>
+    <a href="../../../databases/hawdb/" lang="en" hreflang="en">English</a>
+  </nav>
+  <h1>用 Petal 探索 HawDB</h1>
+  <p>直接打开本机文件夹里的图数据库。不用运行服务器，首次下载后可以离线使用。</p>
+</header>
+<main>
+  <section class="reads">
+    <h2>准备工作</h2>
+    <ul>
+      <li>macOS、Windows 或 Linux 版 Petal。网页版不支持 HawDB。</li>
+      <li>一次性下载。首次使用时 Petal 会提示下载 HawDB（代码约 36 MB），校验通过后才会保留。</li>
+    </ul>
+  </section>
+  <section class="reads">
+    <div>
+      <h2>连接</h2>
+      <p>点右上角的数据库按钮打开连接管理器，选择 HawDB，填写以下字段。<b>Test</b> 可以先测试连接，不影响当前打开的图。</p>
+    </div>
+    <dl>
+      <div><dt>Folder</dt><dd>数据库所在的文件夹。如果里面没有数据库，HawDB 会新建一个。留空则使用内存数据库，关闭后数据就会消失。</dd></div>
+      <div><dt>Load the demo graph</dt><dd>把 Petal 的演示图写入新建的空数据库，方便立即试用。</dd></div>
+    </dl>
+  </section>
+  <section class="reads">
+    <h2>常见情况</h2>
+    <dl>
+      <div><dt>文件夹正在使用</dt><dd>同一时间只有一个进程能打开数据库文件夹，请先关闭另一个程序。</dd></div>
+      <div><dt>带空格或符号的名称</dt><dd>Petal 只能查询由字母、数字和下划线组成的标签和关系类型。</dd></div>
+      <div><dt>在大型数据库中搜索</dt><dd>HawDB 不能按任意属性过滤，所以搜索字词时，Petal 最多读取 20,000 个候选节点再自行筛选，超出的部分搜不到。</dd></div>
+    </dl>
+  </section>
+  <section class="next">
+    <a class="button" href="../../../zh/#download">下载 Petal</a>
+    <a href="../../../zh/databases/">全部数据库</a>
+    <a href="https://github.com/JetSquirrel/petal#hawdb">使用说明中的完整介绍（英文）</a>
+  </section>
+</main>
+<footer>
+  <p>各数据库的名称和标志归其所有者所有。</p>
+</footer>
+</body>
+</html>

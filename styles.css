@@ -93,3 +93,19 @@ footer p + p { margin-top: 0.5rem; }
   figure img { border-radius: 6px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* The database pages: a shorter opening, then plain reference. */
+.hero.page { padding-bottom: clamp(3rem, 6vw, 5rem); }
+.hero.page h1 { max-width: 15em; margin-top: clamp(1.5rem, 4vw, 3.5rem); font-size: clamp(2.5rem, 5.6vw, 5rem); line-height: 1.02; }
+.hero.page > p { max-width: 46ch; margin-top: 1.5rem; font-size: 1.25rem; line-height: 1.5; }
+.reads ul { margin: 0; padding-left: 1.2rem; }
+.reads li { max-width: 62ch; }
+.reads li + li { margin-top: 0.75rem; }
+.reads code { overflow-wrap: anywhere; }
+.reads figure { grid-column: 1 / -1; justify-self: center; max-width: 51rem; }
+.reads.list { display: block; }
+.reads.list dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); column-gap: 4rem; }
+.next { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2rem; }
+.next .button { background: var(--petal); color: #fff; }
+.next .button:hover { background: var(--petal-deep); }
+@media (max-width: 480px) { .bar { flex-wrap: wrap; } .brand { flex-basis: 100%; } }
